@@ -1,0 +1,72 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Two-Column Layout: Books & Celebrities</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      height: 100vh; 
+    }
+
+    .left-column, .right-column {
+      width: 50%;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .left-column {
+      background-color: #d3d3d3; 
+    }
+
+    .right-column {
+      background-color: #ccffcc; 
+    }
+
+    ul {
+      list-style-type: none; 
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="left-column">
+      <h2>Top 5 Kindle Bestsellers</h2>
+      <ul>
+        <li>The Midnight Library</li>
+        <li>Atomic Habits</li>
+        <li>Project Hail Mary</li>
+        <li>Fourth Wing</li>
+        <li>The Housemaid</li>
+      </ul>
+    </div>
+
+    <div class="right-column">
+      <h2>My Favourite Celebrities / Athletes</h2>
+      <ul>
+        <li>Cristiano Ronaldo</li>
+        <li>Virat Kohli</li>
+        <li>Ariana Grande</li>
+        <li>Emma Watson</li>
+        <li>Roger Federer</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<html>
+<head>
+    <title>Image Hover Effects</title>
+    <style>
+        .row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            transition: 0.4s; 
+        }
+
+       
+        .rotate img:hover {
+            transform: rotate(15deg);
+        }
+
+        
+        .scale img:hover {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Row 1: Rotate Effect</h2>
+    <div class="row rotate">
+        <img src="C:\Users\user\OneDrive\Desktop\CSS_3\images\daisy.jpg">
+        <img src="C:\Users\user\OneDrive\Desktop\CSS_3\images\lily.jpg">
+        <img src="C:\Users\user\OneDrive\Desktop\CSS_3\images\lotus.jpg">
+    </div>
+
+    <h2>Row 2: Scale Effect</h2>
+    <div class="row scale">
+        <img src="C:\Users\user\OneDrive\Desktop\CSS_3\images\nature.jpg">
+        <img src="C:\Users\user\OneDrive\Desktop\CSS_3\images\sun.jpg">
+        <img src="C:\Users\user\OneDrive\Desktop\CSS_3\images\tulip.jpg">
+    </div>
+
+</body>
+</html>

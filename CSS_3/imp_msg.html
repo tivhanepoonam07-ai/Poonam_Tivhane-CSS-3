@@ -1,0 +1,38 @@
+<html>
+<head>
+    <title>Marquee Message</title>
+    <style>
+        .marquee-box {
+            width: 100%;
+            overflow: hidden;
+            background-color: #fff;
+        }
+
+        .marquee-text {
+            font-size: 24px;
+            font-weight: bold;
+            color: red;
+            animation: move 1s linear infinite;
+            white-space: nowrap;
+        }
+
+        @keyframes move {
+            0% {
+                transform: translateX(100%);
+                color: red;
+            }
+            100% {
+                transform: translateX(-100%);
+                color: orange;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="marquee-box">
+        <div class="marquee-text"> Exam Form Last Date is Tomorrow! Hurry Up! </div>
+    </div>
+
+</body>
+</html>
